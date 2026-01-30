@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.menu-cover{
+    border-bottom: 1px solid #bbb;
+    padding: 15px 0;
+}
+.menu{
+    position: relative;
+    width: 1200px;
+    margin: 0 auto;
+    max-width: 100%
+}
+.menu .right{
+    text-align: right;
+    position: absolute;
+    right: 0px;
+    top: 0px;
+}
+.menu .left a{
+    margin-right:20px;
+}
+.menu .right a{
+    margin-right:20px;
+}
+.menu a{
+    text-decoration: none;
+    color:#1C294DCC;
+    display: inline-block;
+    padding-left: 30px;
+}
+.menu .city{
+    background:url(geo.png) 0 2px no-repeat;
+    padding-left: 20px;
+}
+.menu .dostavka{
+    background: url(box.png) 0 0 no-repeat;
+}
+.menu .adres{
+    background: url(adres.png) 0 0 no-repeat;
+}
+.menu .email{
+    background: url(pismo.png) 0 0 no-repeat;
+}
+.menu .phone{
+    background: url(phone.png) 0 0 no-repeat;
+}
+.menu .info{
+    position: relative;
+    top: 4px;
+    cursor: pointer;
+}
